@@ -3,7 +3,7 @@
 Effective date: 2026-12-05
 
 This policy covers Gauge cluster, the Claude Code plugin in this repository
-(`gauge-cluster`, published by GitHub user jameskbb; up to 0.10.0 it was
+(`gauge-cluster`, published by GitHub user jameskrape; up to 0.10.0 it was
 named `speedometer`). It says what data the plugin reads, where that data
 goes, how long it is kept, and how to delete it. Every statement here can be checked against
 [`hooks/register.tsx`](hooks/register.tsx), the plugin's only code that runs
@@ -39,7 +39,7 @@ The plugin keeps one value, `history`, in the private key-value store Claude
 Code gives each plugin. For each rate-limit window it holds up to 300
 readings, each a time and a percent used, and drops any reading older than
 24 hours. It is used only to project the
-[burn-rate warnings](https://github.com/jameskbb/claude-code-speedometer#burn-rate-warnings). A reading is added at
+[burn-rate warnings](https://github.com/jameskrape/claude-code-speedometer#burn-rate-warnings). A reading is added at
 most once a minute, from the 5-hour and weekly figures Claude Code itself
 reports. The store holds no prompts, replies, project names or account
 data.
@@ -85,5 +85,5 @@ version.
 ## Contact
 
 Questions about this policy or the plugin's data handling: open an issue at
-<https://github.com/jameskbb/claude-code-speedometer/issues>. Report a
-security problem privately as described in [SECURITY.md](https://github.com/jameskbb/claude-code-speedometer/blob/main/SECURITY.md).
+<https://github.com/jameskrape/claude-code-speedometer/issues>. Report a
+security problem privately as described in [SECURITY.md](https://github.com/jameskrape/claude-code-speedometer/blob/main/SECURITY.md).

@@ -2,14 +2,14 @@
 
 A Claude Code plugin that shows your 5-hour and weekly usage windows as a gauge cluster in a pane beside the chat, with a one-line band of context, cost and turn stats above the prompt. It has 24 looks to pick from under `/config`, from three plain dials to vehicle dashboards, and it warns when a usage window is on course to run out before it resets.
 
-Screenshots of every look, the configuration options and the development notes are in the [repository README](https://github.com/jameskbb/claude-code-speedometer#readme).
+Screenshots of every look, the configuration options and the development notes are in the [repository README](https://github.com/jameskrape/claude-code-speedometer#readme).
 
 ## Install
 
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install gauge-cluster --marketplace jameskbb/claude-code-speedometer
+/plugin install gauge-cluster --marketplace jameskrape/claude-code-speedometer
 ```
 
 The pane opens on its own once the session has a reading; `/gauge-cluster` reopens it if you closed it. Pick a look under `/config`, row **Gauge cluster**.
@@ -48,4 +48,4 @@ The plugin collects nothing for its developer. [PRIVACY.md](PRIVACY.md) is the p
 
 ## Support and license
 
-Report bugs and ask questions in [GitHub Issues](https://github.com/jameskbb/claude-code-speedometer/issues). MIT licensed; see [LICENSE](LICENSE).
+Report bugs and ask questions in [GitHub Issues](https://github.com/jameskrape/claude-code-speedometer/issues). MIT licensed; see [LICENSE](LICENSE).

@@ -10,7 +10,7 @@ receives security fixes.
 
 Please report security problems privately, not in a public issue:
 
-1. Open <https://github.com/jameskbb/claude-code-speedometer/security/advisories/new>
+1. Open <https://github.com/jameskrape/claude-code-speedometer/security/advisories/new>
    (the repository's **Security** tab, then **Report a vulnerability**).
 2. Describe the problem, the plugin and Claude Code versions, and the steps
    that show it.

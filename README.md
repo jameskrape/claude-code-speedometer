@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jameskbb/claude-code-speedometer/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskbb/claude-code-speedometer/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
-  <a href="plugins/gauge-cluster/.claude-plugin/plugin.json"><img alt="Version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskbb%2Fclaude-code-speedometer%2Fmain%2Fplugins%2Fgauge-cluster%2F.claude-plugin%2Fplugin.json&query=%24.version&style=for-the-badge&logo=github&logoColor=white&label=Version&color=2e6b4e"></a>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/jameskbb/claude-code-speedometer?style=for-the-badge&color=blue&label=License"></a>
+  <a href="https://github.com/jameskrape/claude-code-speedometer/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskrape/claude-code-speedometer/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
+  <a href="plugins/gauge-cluster/.claude-plugin/plugin.json"><img alt="Version" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskrape%2Fclaude-code-speedometer%2Fmain%2Fplugins%2Fgauge-cluster%2F.claude-plugin%2Fplugin.json&query=%24.version&style=for-the-badge&logo=github&logoColor=white&label=Version&color=2e6b4e"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/jameskrape/claude-code-speedometer?style=for-the-badge&color=blue&label=License"></a>
   <a href="#install"><img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-555555?style=for-the-badge"></a>
 </p>
 
@@ -22,7 +22,7 @@
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install gauge-cluster --marketplace jameskbb/claude-code-speedometer
+/plugin install gauge-cluster --marketplace jameskrape/claude-code-speedometer
 ```
 
 Answer `y` to add the marketplace, then pick a scope. The pane opens on its own once the session has a reading; `/gauge-cluster` reopens it if you closed it. Pick a look under `/config`, row **Gauge cluster**.
@@ -435,7 +435,7 @@ The plugin collects nothing for its developer and sends no telemetry. [PRIVACY.m
 
 ## Support
 
-Report bugs and ask questions in [GitHub Issues](https://github.com/jameskbb/claude-code-speedometer/issues); see [SUPPORT.md](SUPPORT.md). Report security problems privately as [SECURITY.md](SECURITY.md) describes.
+Report bugs and ask questions in [GitHub Issues](https://github.com/jameskrape/claude-code-speedometer/issues); see [SUPPORT.md](SUPPORT.md). Report security problems privately as [SECURITY.md](SECURITY.md) describes.
 
 ## License
 
