@@ -1,7 +1,7 @@
 {
   "name": "claude-code-speedometer",
   "owner": {
-    "name": "jameskbb"
+    "name": "jameskrape"
   },
   "metadata": {
     "description": "Gauge cluster: Claude Code usage windows as a gauge cluster beside the chat"
